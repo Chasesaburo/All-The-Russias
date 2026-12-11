@@ -9,7 +9,7 @@ on_actions = {
                 set_variable = { hmb_all_the_russias_starting_subject_popularity_2 = party_popularity_100@communism }
                 set_variable = { hmb_all_the_russias_starting_subject_popularity_3 = party_popularity_100@neutrality }
             }
-            RRE = {
+            LAT = {
                 set_variable = { hmb_all_the_russias_starting_subject_ruling = current_party_ideology_group }
                 set_variable = { hmb_all_the_russias_starting_subject_popularity_0 = party_popularity_100@democratic }
                 set_variable = { hmb_all_the_russias_starting_subject_popularity_1 = party_popularity_100@fascism }
@@ -23,6 +23,13 @@ on_actions = {
                 set_variable = { hmb_all_the_russias_starting_subject_popularity_2 = party_popularity_100@communism }
                 set_variable = { hmb_all_the_russias_starting_subject_popularity_3 = party_popularity_100@neutrality }
             }
+            EST = {
+                set_variable = { hmb_all_the_russias_starting_subject_ruling = current_party_ideology_group }
+                set_variable = { hmb_all_the_russias_starting_subject_popularity_0 = party_popularity_100@democratic }
+                set_variable = { hmb_all_the_russias_starting_subject_popularity_1 = party_popularity_100@fascism }
+                set_variable = { hmb_all_the_russias_starting_subject_popularity_2 = party_popularity_100@communism }
+                set_variable = { hmb_all_the_russias_starting_subject_popularity_3 = party_popularity_100@neutrality }
+            }
             POL = {
                 set_autonomy = {
                     target = LIT
@@ -30,12 +37,17 @@ on_actions = {
                     freedom_level = 0
                 }
                 set_autonomy = {
-                    target = RRE
+                    target = LAT
                     autonomy_state = autonomy_puppet
                     freedom_level = 0
                 }
                 set_autonomy = {
                     target = UKR
+                    autonomy_state = autonomy_puppet
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = EST
                     autonomy_state = autonomy_puppet
                     freedom_level = 0
                 }
@@ -55,7 +67,21 @@ on_actions = {
                 clear_variable = hmb_all_the_russias_starting_subject_popularity_2
                 clear_variable = hmb_all_the_russias_starting_subject_popularity_3
             }
-            RRE = {
+            EST = {
+                set_politics = { ruling_party = var:hmb_all_the_russias_starting_subject_ruling }
+                set_popularities = {
+                    democratic = hmb_all_the_russias_starting_subject_popularity_0
+                    fascism = hmb_all_the_russias_starting_subject_popularity_1
+                    communism = hmb_all_the_russias_starting_subject_popularity_2
+                    neutrality = hmb_all_the_russias_starting_subject_popularity_3
+                }
+                clear_variable = hmb_all_the_russias_starting_subject_ruling
+                clear_variable = hmb_all_the_russias_starting_subject_popularity_0
+                clear_variable = hmb_all_the_russias_starting_subject_popularity_1
+                clear_variable = hmb_all_the_russias_starting_subject_popularity_2
+                clear_variable = hmb_all_the_russias_starting_subject_popularity_3
+            }
+            LAT = {
                 set_politics = { ruling_party = var:hmb_all_the_russias_starting_subject_ruling }
                 set_popularities = {
                     democratic = hmb_all_the_russias_starting_subject_popularity_0
