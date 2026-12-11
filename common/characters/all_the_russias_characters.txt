@@ -1,0 +1,16 @@
+characters = {
+    rre_alexander_kerensky = {
+        name = rre_alexander_kerensky
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_unknown
+            }
+        }
+        country_leader = {
+            ideology = centrism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

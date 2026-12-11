@@ -1,0 +1,12 @@
+state = {
+    id = 1083
+    name = STATE_1083
+    manpower = 358292
+    state_category = rural
+    history = {
+        owner = DON
+        add_core_of = DON
+        add_core_of = DAG
+    }
+    provinces = { 683 700 712 728 3682 6701 6730 6748 11632 }
+}

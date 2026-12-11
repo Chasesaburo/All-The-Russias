@@ -1,0 +1,12 @@
+state = {
+    id = 1082
+    name = STATE_1082
+    manpower = 881049
+    state_category = town
+    history = {
+        owner = ARM
+        add_core_of = ARM
+        add_core_of = AZR
+    }
+    provinces = { 1467 1539 1610 9715 11674 11704 }
+}

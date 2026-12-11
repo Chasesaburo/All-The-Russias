@@ -1,0 +1,25 @@
+state = {
+    id = 234
+    name = STATE_234
+    manpower = 2903371
+    state_category = city
+    resources = {
+        tungsten = 17
+        oil = 12
+    }
+    history = {
+        owner = DON
+        victory_points = { 719 3 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            719 = {
+                naval_base = 3
+                coastal_bunker = 1
+            }
+        }
+        add_core_of = UKR
+    }
+    provinces = { 717 719 3760 6741 9696 11668 }
+    local_supplies = 9.0
+}

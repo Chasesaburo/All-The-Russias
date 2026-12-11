@@ -1,0 +1,13 @@
+state = {
+	id = 1086
+	name = "STATE_1086"
+	manpower = 100000
+	state_category = rural
+	history = {
+		owner = TAN
+		add_core_of = TAN
+	}
+	provinces = {
+		1702 1816 4690 4711 12628
+	}
+}
