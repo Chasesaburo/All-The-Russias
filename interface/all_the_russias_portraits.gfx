@@ -1,2 +1,6 @@
 spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_RRE_alexander_kerensky"
+		texturefile = "gfx/leaders/RRE/portrait_RRE_alexander_kerensky.dds"
+	}
 }

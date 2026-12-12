@@ -4,7 +4,15 @@ set_convoys = 0
 set_stability = 0.5
 set_war_support = 0.5
 recruit_character = rre_alexander_kerensky
-promote_character = rre_alexander_kerensky
+recruit_character = rre_viktor_chernov
+recruit_character = rre_anton_denikin
+recruit_character = rre_pyotr_wrangel
+
+set_variable = {
+var = dead_kerensky
+value = 0
+tooltip = set_dead_kerensky_to_1_tt
+}
 
 
 

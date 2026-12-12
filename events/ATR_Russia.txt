@@ -1,0 +1,72 @@
+add_namespace = russian
+
+country_event = {
+	id = russian.1
+	title = russian.1.t
+	desc = russian.1.d
+	picture = GFX_report_event_soviet_tanks
+	is_triggered_only = yes
+	trigger = {
+		tag = RRE	
+	}
+    
+
+
+
+	option = { #Left-SR Mensheviks secure majority in the Duma
+		name = russian.1.a
+		ai_chance = { factor = 30 }
+		set_politics = {
+			ruling_party = democratic
+		}
+		set_variable = {
+			var = dead_kerensky
+			value = 100
+		}
+		promote_character = {
+			character = rre_viktor_chernov
+			ideology = democratic
+		}
+		add_political_power = -200
+		hidden_effect = {
+			retire_character = rre_alexander_kerensky
+		}
+		custom_effect_tooltip = russian.1.a.tt
+
+	}
+	option = { #Denikin declares martial law and dissolves the Duma
+		name = russian.1.b
+		ai_chance = {factor = 30}
+
+		set_variable = {
+			var = dead_kerensky
+			value = 100
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = "White Army (Denikin)"
+			name = "Whites"
+		}
+		add_political_power = -150
+		hidden_effect = {
+			retire_character = rre_alexander_kerensky
+		}
+		custom_effect_tooltip = russian.1.b.tt
+	}
+	option = { #Wragnel's Officers seize the apparatus of state
+		name = russian.1.c 
+		ai_chance = {factor = 40}
+		set_politics = {
+			ruling_party = fascism
+		}
+		set_variable = {
+			var = dead_kerensky
+			value = 100
+		}
+		add_political_power = -100
+		hidden_effect = {
+			retire_character = rre_alexander_kerensky
+		}
+		custom_effect_tooltip = russian.1.c.tt
+	}
+}

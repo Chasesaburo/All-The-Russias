@@ -1,0 +1,9 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            RRE = {
+                country_event = { id = russian.1 days = 3 random_days = 0 } 
+            }
+        }
+    }
+}

@@ -1,0 +1,40 @@
+focus_tree = {
+	id = russia_focus
+
+	country = {
+		factor = 0
+
+		modifier = {
+			add = 10
+			tag = RRE
+		}
+	}
+
+	default = no
+
+	focus = {
+		id = RRE_kerensky_1
+		icon = GFX_SOV_infrastructure_effort_nsb_ccp_2d_sov_compatibility
+		x = 10
+		y = 1
+		cost = 1
+
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = set_dead_kerensky_to_1_tt
+				check_variable = {
+					dead_kerensky > 99
+				}
+			}
+		}
+		bypass = {
+			custom_trigger_tooltip = {
+				check_variable = {
+					dead_kerensky > 99
+				}
+			}			
+		}
+
+	}
+}

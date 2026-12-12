@@ -4,7 +4,7 @@ set_convoys = 0
 set_stability = 0.5
 set_war_support = 0.5
 
-# Additional starting history effects
+
 set_technology = {
     tech_support = 1
     tech_engineers = 1
