@@ -37,4 +37,81 @@ focus_tree = {
 		}
 
 	}
+
+	focus = {
+		id = RRE_chernov_1
+		icon = GFX_goal_support_democracy
+		x = 8
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = RRE_kerensky_1
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = set_chernov_leader_to_1_tt
+				check_variable = {
+					chernov_leader > 99
+				}
+			}
+
+		}
+
+		completion_reward = {
+			news_event = russian.news.1
+		}
+	}
+
+	focus = {
+		id = RRE_denikin_1
+		icon = GFX_goal_support_democracy
+		x = 10
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = RRE_kerensky_1
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = set_denikin_leader_to_1_tt
+				check_variable = {
+					denikin_leader > 99
+				}
+			}
+
+		}
+
+		completion_reward = {
+			news_event = russian.news.2
+		}
+	}
+	focus = {
+		id = RRE_wrangel_1
+		icon = GFX_goal_support_democracy
+		x = 12
+		y = 2
+		cost = 5
+
+		prerequisite = {
+			focus = RRE_kerensky_1
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = set_wrangel_leader_to_1_tt
+				check_variable = {
+					wrangel_leader > 99
+				}
+			}
+
+		}
+
+		completion_reward = {
+			news_event = russian.news.3
+		}
+	}
 }

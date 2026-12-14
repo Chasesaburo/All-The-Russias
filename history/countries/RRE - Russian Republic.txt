@@ -14,6 +14,20 @@ value = 0
 tooltip = set_dead_kerensky_to_1_tt
 }
 
+set_variable = {
+var = chernov_leader
+value = 0
+}
+
+set_variable = {
+var = denikin_leader
+value = 0
+}
+
+set_variable = {
+var = wrangel_leader
+value = 0
+}
 
 
 

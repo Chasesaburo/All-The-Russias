@@ -1,0 +1,23 @@
+spriteTypes = {
+	
+
+
+	spriteType = {
+		name = "GFX_news_event_chernov"
+		texturefile = "gfx/event_pictures/news_event_RRE_chernov.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_wrangel"
+		texturefile = "gfx/event_pictures/news_event_RRE_wrangel.dds"
+	}
+
+		spriteType = {
+		name = "GFX_news_event_denikin"
+		texturefile = "gfx/event_pictures/news_event_RRE_denikin.dds"
+	}
+
+}
+
+
+

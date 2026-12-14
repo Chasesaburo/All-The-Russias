@@ -1,4 +1,5 @@
 add_namespace = russian
+add_namespace = russian.news
 
 country_event = {
 	id = russian.1
@@ -23,9 +24,9 @@ country_event = {
 			var = dead_kerensky
 			value = 100
 		}
-		promote_character = {
-			character = rre_viktor_chernov
-			ideology = democratic
+		set_variable = {
+			var = chernov_leader
+			value = 100
 		}
 		add_political_power = -200
 		hidden_effect = {
@@ -40,6 +41,10 @@ country_event = {
 
 		set_variable = {
 			var = dead_kerensky
+			value = 100
+		}
+		set_variable = {
+			var = denikin_leader
 			value = 100
 		}
 		set_party_name = {
@@ -63,10 +68,100 @@ country_event = {
 			var = dead_kerensky
 			value = 100
 		}
+		set_variable = {
+			var = wrangel_leader
+			value = 100
+		}
 		add_political_power = -100
 		hidden_effect = {
 			retire_character = rre_alexander_kerensky
 		}
 		custom_effect_tooltip = russian.1.c.tt
+	}
+}
+
+news_event = {
+	id = russian.news.1
+	title = {
+		text = russian.news.1.t
+	}
+	desc = {
+		text = russian.news.1.desc
+	}
+
+	picture = GFX_news_event_chernov
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = russian.news.1.a
+		trigger = {
+			tag = RRE
+		}
+	}
+
+	option = {
+		name = russian.news.1.b
+		trigger = {
+			NOT = { tag = RRE }
+		}
+	}
+}
+
+news_event = {
+	id = russian.news.2
+	title = {
+		text = russian.news.2.t
+	}
+	desc = {
+		text = russian.news.2.desc
+	}
+
+	picture = GFX_news_event_denikin
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = russian.news.2.a
+		trigger = {
+			tag = RRE
+		}
+	}
+
+	option = {
+		name = russian.news.2.b
+		trigger = {
+			NOT = { tag = RRE }
+		}
+	}
+}
+news_event = {
+	id = russian.news.3
+	title = {
+		text = russian.news.3.t
+	}
+	desc = {
+		text = russian.news.3.desc
+	}
+
+	picture = GFX_news_event_wrangel
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = russian.news.3.a
+		trigger = {
+			tag = RRE
+		}
+	}
+
+	option = {
+		name = russian.news.3.b
+		trigger = {
+			NOT = { tag = RRE }
+		}
 	}
 }

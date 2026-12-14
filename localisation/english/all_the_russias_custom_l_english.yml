@@ -1,5 +1,8 @@
 ﻿l_english:
  set_dead_kerensky_to_1_tt: "§HThe shot has rung around the world§ §W"
+ set_chernov_leader_to_1_tt: "§HViktor Chernov outmanuvered his opponents and saved democracy§W"
+ set_denikin_leader_to_1_tt: "§HAnton Denikin has saved Russia from chaos and instability§W"
+ set_wrangel_leader_to_1_tt: "§HWrangle has seized control, February is dead§W"
  russian.1.a.tt: "§RYesterday Lenin and Trotsky; today Kerensky; another tomorrow.§ §W"
  russian.1.b.tt: "§RThe most ferocious and cruel struggle is underway!§ §W"
  russian.1.c.tt: "§RSoon everything that constitutes our lives will strike the world as useless. A period of barbarism is about to begin and it will last for decades.§ §W"
